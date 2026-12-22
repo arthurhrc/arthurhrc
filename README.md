@@ -1,41 +1,46 @@
-# Arthur Carvalho
+<div align="center">
+  <h1>Hi, I'm Arthur 👋</h1>
+  <p> · Full Stack Developer · </p>
+</div>
 
-Desenvolvedor full stack. Faço sistemas em que dinheiro e estoque não podem dar errado, do banco de dados à tela.
+---
 
-**[arthurhrc.vercel.app](https://arthurhrc.vercel.app)** · [English](https://arthurhrc.vercel.app/en/) · [Artigos no Medium](https://medium.com/@arthurhrc)
+<div align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
-## Dá para testar agora, sem cadastro
+</div>
 
-**[Stride](https://github.com/arthurhrc/stride)** · [abrir a demo](https://stride-orpin-ten.vercel.app/demo)<br>
-Kanban, Scrum, OKR, Business Canvas e Retrospectiva na mesma ferramenta. As mudanças do time aparecem sozinhas, sem atrapalhar quem está arrastando ou editando.<br>
-`Next.js` `TypeScript` `Prisma` `PostgreSQL`
+---
 
-**[Desembaraço](https://github.com/arthurhrc/desembaraco)** · [calcular uma carga](https://desembaraco.vercel.app)<br>
-Quanto custa importar para o Brasil antes e depois da CBS, com base, alíquota, fórmula e norma de cada tributo.<br>
-`TypeScript`
+## GitHub Stats
 
-**[Eixo](https://eixo-distribuidora.vercel.app)**<br>
-O ERP que eu vendo para distribuidoras de pequeno e médio porte: pedido, estoque, entrega e financeiro ligados entre si. A demonstração roda no navegador.<br>
-`React` `PostgreSQL` `Supabase`
 
-## Ferramentas para quem programa
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arthurhrc&theme=tokyo-night&hide_border=true"/>
+</div>
 
-**[Contraprova](https://github.com/arthurhrc/contraprova)**<br>
-Encontra a menor sequência de falhas que faz uma integração Pix errar dinheiro. Sobe o seu sistema, faz o papel do banco e repete o cenário com cada falha possível.<br>
-`Go`
+---
 
-**[Kardec](https://github.com/arthurhrc/kardec)** · [documentação](https://pkg.go.dev/github.com/arthurhrc/kardec)<br>
-Biblioteca que escreve PDF em Go puro, com fontes embutidas e sem nada para instalar no servidor. Roda até [dentro do navegador](https://arthurhrc.vercel.app).<br>
-`Go`
+## Projetos em destaque
 
-## Mais projetos
+| Projeto | Descrição | Stack |
+|---|---|---|
+| [Kardec](https://github.com/arthurhrc/kardec) | Lib Go para gerar PDFs document-style com fontes embutidas, AES-128, PKCS#7 ICP-Brasil e PDF/UA strict — zero dependência de runtime | Go · stdlib · OFL |
+| [Stride](https://github.com/arthurhrc/stride) | Plataforma de gestão ágil com Kanban, Scrum, OKR e Business Canvas | Next.js · TypeScript · PostgreSQL |
+| [PairPocket](https://github.com/arthurhrc/pairpocket) | Controle financeiro para casais com metas e gráficos | Next.js · TypeScript · Recharts |
+| [Busquei](https://github.com/arthurhrc/busquei) | Clone do Google Search com Google Custom Search API | JavaScript · CSS |
+| [TCC Clínica](https://github.com/arthurhrc/TCC-Clinica-Odontologica) | Sistema de gestão para clínica odontológica | Java · HTML · JavaScript |
 
-- **[PairPocket](https://github.com/arthurhrc/pairpocket)** · [abrir](https://pairpocket.vercel.app): finanças de casal, com divisão de despesas e acerto do mês. `Next.js` `TypeScript` `PostgreSQL`
-- **[Clínica odontológica](https://github.com/arthurhrc/TCC-Clinica-Odontologica)** · [abrir](https://tcc-odonto.vercel.app): agenda, pacientes e relatórios, meu trabalho de conclusão de curso. `Java` `Spring Boot`
-- **[Busquei](https://github.com/arthurhrc/busquei)** · [abrir](https://busqueiai.vercel.app): buscador no estilo do Google, feito na faculdade. `JavaScript`
+---
 
-## Escrevo sobre o que quebra em produção
-
-- [Quando a resposta do banco se perde no meio do Pix](https://medium.com/@arthurhrc/quando-a-resposta-do-banco-se-perde-no-meio-do-pix-459c56e62cf1)
-- [Idempotência em Pix: o retry que quase pagou duas vezes](https://medium.com/@arthurhrc/idempot%C3%AAncia-em-pix-o-retry-que-quase-pagou-duas-vezes-48ce44babfef)
-- [Por que abandonei o DOCX-via-LibreOffice e escrevi minha própria lib de PDF em Go](https://medium.com/@arthurhrc/por-que-abandonei-o-docx-via-libreoffice-e-escrevi-minha-pr%C3%B3pria-lib-de-pdf-em-go-799e14e7e342)
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</div>

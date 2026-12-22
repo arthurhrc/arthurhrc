@@ -34,8 +34,10 @@
 | Projeto | Descrição | Stack |
 |---|---|---|
 | [Kardec](https://github.com/arthurhrc/kardec) | Lib Go para gerar PDFs document-style com fontes embutidas, AES-128, PKCS#7 ICP-Brasil e PDF/UA strict — zero dependência de runtime | Go · stdlib · OFL |
-| [Stride](https://github.com/arthurhrc/stride) | Plataforma de gestão ágil com Kanban, Scrum, OKR e Business Canvas | Next.js · TypeScript · PostgreSQL |
-| [PairPocket](https://github.com/arthurhrc/pairpocket) | Controle financeiro para casais com metas e gráficos | Next.js · TypeScript · Recharts |
+| [Contraprova](https://github.com/arthurhrc/contraprova) | Encontra a menor sequência de falhas que quebra uma integração Pix | Go · MIT |
+| [Desembaraço](https://github.com/arthurhrc/desembaraco) | Custo de importação no Brasil, antes e depois da CBS | TypeScript · MIT |
+| [Stride](https://github.com/arthurhrc/stride) | Plataforma de gestão ágil com Kanban, Scrum, OKR, Business Canvas e Retrospectiva | Next.js · TypeScript · PostgreSQL |
+| [PairPocket](https://github.com/arthurhrc/pairpocket) | Controle financeiro para casais com divisão de despesas, metas e gráficos | Next.js · TypeScript · PostgreSQL |
 | [Busquei](https://github.com/arthurhrc/busquei) | Clone do Google Search com Google Custom Search API | JavaScript · CSS |
 | [TCC Clínica](https://github.com/arthurhrc/TCC-Clinica-Odontologica) | Sistema de gestão para clínica odontológica | Java · HTML · JavaScript |
 

@@ -24,7 +24,11 @@
 
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arthurhrc&theme=tokyonight"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=arthurhrc&show_icons=true&theme=tokyonight&hide_border=true&hide=issues,contribs"/>
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arthurhrc&layout=compact&theme=tokyonight&hide_border=true&langs_count=6"/>
+</div>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=arthurhrc&theme=tokyonight&hide_border=true&locale=pt_BR"/>
 </div>
 
 ---
@@ -41,7 +45,6 @@
 | [Desembaraço](https://github.com/arthurhrc/desembaraco) | Custo de importação no Brasil, antes e depois da CBS | TypeScript · MIT |
 | [Stride](https://github.com/arthurhrc/stride) | Plataforma de gestão ágil com Kanban, Scrum, OKR, Business Canvas e Retrospectiva | Next.js · TypeScript · PostgreSQL |
 | [PairPocket](https://github.com/arthurhrc/pairpocket) | Controle financeiro para casais com divisão de despesas, metas e gráficos | Next.js · TypeScript · PostgreSQL |
-| [Busquei](https://github.com/arthurhrc/busquei) | Clone do Google Search com Google Custom Search API | JavaScript · CSS |
 | [TCC Clínica](https://github.com/arthurhrc/TCC-Clinica-Odontologica) | Sistema de gestão para clínica odontológica | Java · HTML · JavaScript |
 
 ---

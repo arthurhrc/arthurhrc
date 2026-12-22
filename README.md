@@ -24,7 +24,7 @@
 
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=arthurhrc&theme=tokyo-night&hide_border=true"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arthurhrc&theme=tokyonight"/>
 </div>
 
 ---
@@ -33,7 +33,9 @@
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [Kardec](https://github.com/arthurhrc/kardec) | Lib Go para gerar PDFs document-style com fontes embutidas, AES-128, PKCS#7 ICP-Brasil e PDF/UA strict — zero dependência de runtime | Go · stdlib · OFL |
+| [Kardec](https://github.com/arthurhrc/kardec) | Lib Go para gerar PDFs document-style com fontes embutidas, criptografia AES, assinatura PKCS#7, PDF/A e PDF/UA — zero dependência de sistema | Go · MIT |
+| [Pacioli](https://github.com/arthurhrc/pacioli) | Recebe e paga em stablecoin sem creditar o que a rede desfaz e sem pagar duas vezes | Go · Solidity · PostgreSQL |
+| [Mabillon](https://github.com/arthurhrc/mabillon) | GitHub Action que confere se os PDFs cumprem o que prometem: assinatura, PDF/A e PDF/UA | Python · GitHub Actions |
 | [Contraprova](https://github.com/arthurhrc/contraprova) | Encontra a menor sequência de falhas que quebra uma integração Pix | Go · MIT |
 | [Desembaraço](https://github.com/arthurhrc/desembaraco) | Custo de importação no Brasil, antes e depois da CBS | TypeScript · MIT |
 | [Stride](https://github.com/arthurhrc/stride) | Plataforma de gestão ágil com Kanban, Scrum, OKR, Business Canvas e Retrospectiva | Next.js · TypeScript · PostgreSQL |

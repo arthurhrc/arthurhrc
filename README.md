@@ -10,8 +10,6 @@ Desenvolvedor full stack. Faço sistemas em que dinheiro e estoque não podem da
 Kanban, Scrum, OKR, Business Canvas e Retrospectiva na mesma ferramenta. As mudanças do time aparecem sozinhas, sem atrapalhar quem está arrastando ou editando.<br>
 `Next.js` `TypeScript` `Prisma` `PostgreSQL`
 
-[![Quadro do Stride com tarefas em quatro colunas](https://raw.githubusercontent.com/arthurhrc/stride/master/public/telas/kanban.png)](https://stride-orpin-ten.vercel.app/demo)
-
 **[Desembaraço](https://github.com/arthurhrc/desembaraco)** · [calcular uma carga](https://desembaraco.vercel.app)<br>
 Quanto custa importar para o Brasil antes e depois da CBS, com base, alíquota, fórmula e norma de cada tributo.<br>
 `TypeScript`
